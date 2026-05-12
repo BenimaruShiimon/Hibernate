@@ -1,7 +1,9 @@
 package org.example.hibernate.entity;
 
+import jakarta.annotation.Nullable;
 import jakarta.persistence.*;
 import lombok.*;
+import org.antlr.v4.runtime.misc.NotNull;
 import org.hibernate.proxy.HibernateProxy;
 
 import java.util.Objects;
